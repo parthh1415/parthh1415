@@ -1,56 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hero-light.svg" width="100%" alt="Parth Srivastava. Machine learning researcher at Nova Lab. I build models for markets, motion and autonomy.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hero-light.svg" width="100%" alt="Parth Srivastava. Machine learning researcher at Nova Lab. I build models for markets, motion and autonomy."></picture>
 
 Computer science and statistics at UT Dallas, class of 2028. Targeting ML engineering and research roles.
 
-### Now
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/now-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/now-light.svg" width="100%" alt="Now. ML Researcher, Nova Lab, Sep 2026 to present. Object-level trajectory prediction for an autonomy stack, with baselines over the 3D multi-object tracker. Project Lead, Fintech UTD, Fall 2026 to present. Leading a multi-agent trading system with a risk agent that can veto trades on drawdown and VaR limits. Developer and Mentor, Artificial Intelligence Society, Jan 2026 to present. Building ResearchMate, a vision RAG paper-search tool on ColQwen2 and Qdrant. Mentored a team of 6."></picture>
 
-**ML Researcher, Nova Lab**<br>
-Object-level trajectory prediction for an autonomy stack, with constant-velocity and constant-turn-rate baselines over the 3D multi-object tracker.<br>
-<sub>Sep 2026 to present</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/before-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/before-light.svg" width="100%" alt="Before. AI/ML Research Intern, UTD Department of Neuroscience, Mar to Oct 2026. Markerless pose pipeline on Lightning Pose and SLEAP for a Parkinson's study. Removed manual annotation on 108K frames from a 5-camera rig. Software Engineering Intern, MyMobiforce, Jun to Aug 2025. Shipped multilingual inference pipelines for 15+ languages and cut inference API latency to under 20 ms."></picture>
 
-**Project Lead, Fintech UTD**<br>
-Leading a multi-agent trading system with a risk agent that can veto trades on drawdown and VaR limits.<br>
-<sub>Fall 2026 to present</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/tools-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/tools-light.svg" width="100%" alt="Tools: Python, TypeScript, JavaScript, C++, C, Java, Swift, Bash, PyTorch, scikit-learn, Hugging Face, FastAPI, Docker, Linux, ROS, Qdrant, Actions, SQL."></picture>
 
-**Developer and Mentor, Artificial Intelligence Society**<br>
-Building ResearchMate, a vision RAG paper-search tool on ColQwen2 and Qdrant. Mentored a team of 6.<br>
-<sub>Jan 2026 to present</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-light.svg" width="100%" alt="Selected work"></picture>
 
-### Before
+<p><a href="https://github.com/parthh1415/Live-ETH-Execution-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-eth-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-eth-light.svg" width="33.3%" alt="Live ETH Execution Simulator. An LSTM with temporal attention that learns online from a live ETH-USDT feed. 426 trades over a 34-hour live run, scored net of slippage. PyTorch, FastAPI."></picture></a><a href="https://github.com/parthh1415/Orbit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-orbit-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-orbit-light.svg" width="33.3%" alt="Orbit. An event intelligence terminal. Gemini handles three narrow jobs and trade decisions stay deterministic, under 240+ tests and strict mypy. Python, Gemini API, FastAPI."></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-quante-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/work-quante-light.svg" width="33.3%" alt="QuantE. Scores earnings-call transcripts on language momentum, guidance and analyst pressure to produce a directional signal. sentence-transformers, FastAPI."></picture></p>
 
-**AI/ML Research Intern, UTD Department of Neuroscience**<br>
-Markerless pose pipeline on Lightning Pose and SLEAP for a Parkinson's study. Removed manual annotation on 108K frames from a 5-camera rig.<br>
-<sub>Mar to Oct 2026</sub>
-
-**Software Engineering Intern, MyMobiforce**<br>
-Shipped multilingual inference pipelines for 15+ languages and cut inference API latency to under 20 ms.<br>
-<sub>Jun to Aug 2025</sub>
-
-### Selected work
-
-**[Live ETH Execution Simulator](https://github.com/parthh1415/Live-ETH-Execution-Simulator)**<br>
-An LSTM with temporal attention that learns online from a live ETH-USDT feed. 426 trades over a 34-hour live run, scored net of slippage.<br>
-<sub>PyTorch, FastAPI</sub>
-
-**[Orbit](https://github.com/parthh1415/Orbit)**<br>
-An event intelligence terminal. Gemini handles three narrow jobs and trade decisions stay deterministic, under 240+ tests and strict mypy.<br>
-<sub>Python, Gemini API, FastAPI</sub>
-
-**QuantE**<br>
-Scores earnings-call transcripts on language momentum, guidance and analyst pressure to produce a directional signal.<br>
-<sub>Python, sentence-transformers, FastAPI</sub>
-
-### Tools
-
-Python, TypeScript, JavaScript, C++, C, Java, Swift, SQL, Bash<br>
-PyTorch, scikit-learn, Hugging Face, sentence-transformers, Lightning Pose, SLEAP<br>
-FastAPI, WebSockets, Docker, Linux, ROS, Qdrant, GitHub Actions
-
-### Hackathons
-
-<sub>Meta Hackathon, HackRice 16, HackTX 2026, HackUTD 2026, Fidelity Hacks, Hook 'Em Hacks 2026, HackAI 2026, HackSMU VII, HackHCC 2026</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hackathons-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hackathons-light.svg" width="100%" alt="Hackathons: Meta Hackathon, HackRice 16, HackTX 2026, HackUTD 2026, Fidelity Hacks, Hook 'Em Hacks 2026, HackAI 2026, HackSMU VII, HackHCC 2026."></picture>
 
 <p align="center"><samp><a href="https://www.linkedin.com/in/parth-srivastava">LinkedIn</a> &nbsp;&nbsp; <a href="https://github.com/parthh1415?tab=repositories">Repositories</a></samp></p>
