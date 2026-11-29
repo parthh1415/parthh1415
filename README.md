@@ -14,6 +14,6 @@ Computer science and statistics at UT Dallas, class of 2028. Targeting software 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hackathons-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hackathons-light.svg" width="100%" alt="Hackathons: Meta Hackathon, HackRice 16, HackTX 2026, HackUTD 2026, Fidelity Hacks, Hook 'Em Hacks 2026, HackAI 2026, HackSMU VII, HackHCC 2026."></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hobbies-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hobbies-light.svg" width="100%" alt="Outside work: Music, the passion, Mountain biking, Custom keyboards, Custom watches."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hobbies-dark.svg"><img src="https://raw.githubusercontent.com/parthh1415/parthh1415/main/assets/hobbies-light.svg" width="100%" alt="Outside work: Music, the passion, Mountain biking, Custom keyboards, Custom watches. On repeat: Hesitating by Malcolm Todd, Dirty Love."></picture>
 
 <p align="center"><samp><a href="https://www.linkedin.com/in/parth-srivastava">LinkedIn</a> &nbsp;&nbsp; <a href="https://github.com/parthh1415?tab=repositories">Repositories</a></samp></p>
