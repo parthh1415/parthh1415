@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/parthh1415/parthh1415/raw/main/assets/hero-dark.svg"><img src="https://github.com/parthh1415/parthh1415/raw/main/assets/hero-light.svg" width="100%" alt="Parth Srivastava. Machine learning researcher at Nova Lab. I build models for markets, motion and autonomy."></picture>
 
-Computer science and statistics at UT Dallas, class of 2028. Targeting software engineering and AI engineering roles.
+Computer science and statistics at UT Dallas, class of 2028.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/parthh1415/parthh1415/raw/main/assets/now-dark.svg"><img src="https://github.com/parthh1415/parthh1415/raw/main/assets/now-light.svg" width="100%" alt="Now. ML Researcher, Nova Lab, Sep 2026 to present. Object-level trajectory prediction for an autonomy stack, with baselines over the 3D multi-object tracker. Project Lead, Fintech UTD, Fall 2026 to present. Leading a multi-agent trading system with a risk agent that can veto trades on drawdown and VaR limits. Developer and Mentor, Artificial Intelligence Society, Jan 2026 to present. Building ResearchMate, a vision RAG paper-search tool on ColQwen2 and Qdrant. Mentored a team of 6."></picture>
 
